@@ -1,0 +1,6 @@
+Total protein we can take: 100
+
+Selected Food Items:
+Milk -> Protein: 40
+Eggs -> Protein: 30
+Fruits -> Protein: 30

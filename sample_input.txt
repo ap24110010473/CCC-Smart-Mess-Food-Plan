@@ -1,0 +1,9 @@
+Enter number of food items: 4
+
+Food items:
+Rice 50 60
+Milk 30 40
+Eggs 20 30
+Fruits 40 50
+
+Enter budget: 80
